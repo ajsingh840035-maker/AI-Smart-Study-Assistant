@@ -1,0 +1,7 @@
+
+streamlit
+pandas
+reportlab
+openpyxl
+openai
+python-dotenv
